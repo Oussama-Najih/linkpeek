@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "LinkPeek",
+    "slug": "linkpeek",
+    "version": "1.0.6",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.linkpeek.app",
+      "versionCode": 7
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-sharing",
+        {
+          "android": {
+            "enabled": true,
+            "singleShareMimeTypes": [
+              "text/plain"
+            ]
+          },
+          "ios": {
+            "enabled": false
+          }
+        }
+      ],
+      "expo-router",
+      "expo-secure-store"
+    ],
+    "scheme": "linkpeek",
+    "extra": {
+      "eas": {
+        "projectId": "20452aa0-0409-427f-ba7f-36c03a316638"
+      }
+    },
+    "owner": "faspers-team"
+  }
+}
